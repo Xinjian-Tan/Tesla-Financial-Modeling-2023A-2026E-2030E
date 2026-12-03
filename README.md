@@ -1,4 +1,4 @@
-# Tesla Financial Modeling
+# Tesla Financial Modeling(I am making AI product about this program)
 
 （About this program, I am designing and developing a new AI product to help financial modelers work more smoothly)
 

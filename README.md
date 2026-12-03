@@ -1,5 +1,7 @@
 # Tesla Financial Modeling
 
+（About this program,I am designing and developing a new AI product to help financial modelers work more smoothly)
+
 A comprehensive Tesla financial modeling project covering historical financial analysis, three-statement modeling, revenue and cost forecasting, scenario analysis, working capital, debt, D&A, financial statement projections and 
 DCF valuation
 
